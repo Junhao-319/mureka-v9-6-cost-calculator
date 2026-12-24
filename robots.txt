@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://junhao-319.github.io/mureka-v9-6-cost-calculator/sitemap.xml
